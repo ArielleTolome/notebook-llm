@@ -1,0 +1,81 @@
+# Digital Ad Guide — All Longform
+
+Total: 75 videos (newest first)
+
+| # | Duration | Title | URL |
+|---|----------|-------|-----|
+| 1 | 12:37 | Use This to Make Better Video Ads | https://www.youtube.com/watch?v=xCsJexyM4nA |
+| 2 | 24:54 | I Grew My Skool Group with Meta Ads & You Can Too (9 Tips) | https://www.youtube.com/watch?v=lNf1T0pb5oc |
+| 3 | 45:00 | All the Most Important Meta Ads Features (2026) | https://www.youtube.com/watch?v=40PxbTUoQBo |
+| 4 | 6:45 | Your Ad Account is a Reflection of Your Business | https://www.youtube.com/watch?v=E9KkvKxgurg |
+| 5 | 13:15 | Do This If You Want A More Stable Ad Account | https://www.youtube.com/watch?v=sNXdrixxbgk |
+| 6 | 6:02 | Should You Target Worldwide with Meta Ads? | https://www.youtube.com/watch?v=V_R2qFU1e5c |
+| 7 | 15:50 | I tried Manus for Meta Ads. Here are my thoughts. | https://www.youtube.com/watch?v=nS38H-VFTXE |
+| 8 | 9:37 | Should You Get Meta Verified? | https://www.youtube.com/watch?v=nD7mYhjHqh8 |
+| 9 | 1:05:17 | Scaling Meta Ads Through The Eyes Of A Fractional CFO | https://www.youtube.com/watch?v=ZQJNEn8sZW0 |
+| 10 | 7:33 | How To Minimize Meta Ads Volatility | https://www.youtube.com/watch?v=rVWQPqYuEHs |
+| 11 | 12:27 | How to Make Clear Ads that Scale | https://www.youtube.com/watch?v=ISidRHC223E |
+| 12 | 5:56 | How to Make Static Image Ads Work On All Meta Ads Placements | https://www.youtube.com/watch?v=LM27Q74Lu60 |
+| 13 | 28:40 | How to Get AI to Recommend Your Business in 2026 | https://www.youtube.com/watch?v=EgEtLqoYSnw |
+| 14 | 13:50 | This Stupid Simple Strategy Consistently Works in 2026 | https://www.youtube.com/watch?v=S9DVBWo-bzM |
+| 15 | 10:51 | 8-Figure Advertiser Explains CBO & ABO in Simple Terms | https://www.youtube.com/watch?v=E9yx17xAUrs |
+| 16 | 21:13 | How to Optimize Your Meta Ads (2026) | https://www.youtube.com/watch?v=TMOfiSdx7Tg |
+| 17 | 14:25 | How to Optimize Your Meta Ads Text Fields for Maximum Impact | https://www.youtube.com/watch?v=SxAxhfMyjJk |
+| 18 | 2:46 | Thank You To My Followers. What's Next? | https://www.youtube.com/watch?v=_W5Ja-v-dnQ |
+| 19 | 28:09 | My Big Takeaways from BFCM 2025 | https://www.youtube.com/watch?v=zfCKEuAUTCU |
+| 20 | 11:33 | My Insane Black Friday Offer Ends December 1st - Don’t Miss Out! | https://www.youtube.com/watch?v=C791_iW-xJU |
+| 21 | 13:37 | Do You Have This NEW Button in Your Ads Manager?? | https://www.youtube.com/watch?v=7ulnFVRFhaA |
+| 22 | 23:46 | Black Friday 2025 is Upon Us... | https://www.youtube.com/watch?v=HteqAwrbSvg |
+| 23 | 16:42 | Andromeda: Creative Volume, Diversity & Fatigue Explained | https://www.youtube.com/watch?v=D4YFMGxZLIw |
+| 24 | 7:35 | Meta's Algorithm Isn't Always Right (Here's Proof) | https://www.youtube.com/watch?v=pmjAo-kACm4 |
+| 25 | 8:29 | The Return Of FB Feedback Score?? (2025) | https://www.youtube.com/watch?v=v2_gerh1RZs |
+| 26 | 23:58 | Easy Framework To Diversify Your Creatives Fast | https://www.youtube.com/watch?v=WFVrYwl8g-w |
+| 27 | 23:57 | The Truth About Meta's Andromeda Update | https://www.youtube.com/watch?v=POAYfUwlxtQ |
+| 28 | 4:32 | NEW Alert in the Ads Manager Proves Meta Scans Your Ads | https://www.youtube.com/watch?v=5RFp9l59mxw |
+| 29 | 10:42 | Analyze Your Data Faster With This Meta Ads Labeling System | https://www.youtube.com/watch?v=_FovwQZhqWQ |
+| 30 | 10:01 | Make Sure These Meta Ads Settings are OFF! | https://www.youtube.com/watch?v=uxqQp08NqhY |
+| 31 | 31:12 | How to Scale Meta Ads in 2025 | https://www.youtube.com/watch?v=BxiBIvuphXM |
+| 32 | 14:34 | Why the Meta Ads 20% Scaling Rule Isn't The Best (2025) | https://www.youtube.com/watch?v=5HzhQUrAWK8 |
+| 33 | 59:14 | Copywriting Crash Course (Full Course Free) | https://www.youtube.com/watch?v=LO8PGRD52N0 |
+| 34 | 6:52 | How Meta Ads Algorithm Actually Works (2025) | https://www.youtube.com/watch?v=OMD9jDhfMwE |
+| 35 | 12:47 | Analyzing My Own Meta Ads (Gold) | https://www.youtube.com/watch?v=5Rj_nyc7muQ |
+| 36 | 4:56 | Just Because Meta Ads Don't Get Spend, Doesn't Mean They're Bad | https://www.youtube.com/watch?v=Ugmp2UuU8oI |
+| 37 | 22:21 | Debunking the 1 CBO Campaign Meta Ads Testing Strategy | https://www.youtube.com/watch?v=PC5WZxfoe54 |
+| 38 | 13:59 | Steal My Black Friday Strategy for 2025 (Case Study Inside) | https://www.youtube.com/watch?v=7apg6N63L3k |
+| 39 | 23:19 | Every Important Meta Ad Metric Explained (2025) | https://www.youtube.com/watch?v=kw2hH7r0zKY |
+| 40 | 22:24 | Every Meta Ads Update You Need to Know (July 2025) | https://www.youtube.com/watch?v=EULZeInHQCU |
+| 41 | 47:02 | Complete Guide to Testing Meta Ads in 2025 (Save This) | https://www.youtube.com/watch?v=s8lT5CzbptI |
+| 42 | 19:53 | What You Need To Know About Advertising & Law with Robert Freund | https://www.youtube.com/watch?v=FU8XnCXI6dA |
+| 43 | 3:45 | Why Organic Content Boosts Meta Ads Performance | https://www.youtube.com/watch?v=rcMF9ggg4HQ |
+| 44 | 6:14 | Lie to ChatGPT = Get Better Results? | https://www.youtube.com/watch?v=gAtl0-qSHxQ |
+| 45 | 10:10 | How to Handle Meta Ads Comments Like a Pro | https://www.youtube.com/watch?v=HGueXBM0yDY |
+| 46 | 21:40 | Meta Ads Copywriting in an Uncertain Market (2025) | https://www.youtube.com/watch?v=HD5SgV5RTig |
+| 47 | 25:12 | How To Make Ads Meta's Algorithm "Likes" | https://www.youtube.com/watch?v=xBwK3C2-kgY |
+| 48 | 17:21 | What You Need To Know About CPMs on Meta Ads (2025) | https://www.youtube.com/watch?v=fJddJLiREQg |
+| 49 | 10:22 | 5.5x ROAS with an Awareness Campaign? Interesting... | https://www.youtube.com/watch?v=GM_C4o6oock |
+| 50 | 19:33 | Free Case Study: Improving ROAS while Scaling | https://www.youtube.com/watch?v=eFeU1Cfnhws |
+| 51 | 13:07 | Meta Ads in 2025: Move Slow, Get Left Behind | https://www.youtube.com/watch?v=IiQ78V_C0ac |
+| 52 | 20:09 | Sneaky Ways Meta Gets You To Spend More Money (Be Careful) | https://www.youtube.com/watch?v=lVG-8tCNc7Q |
+| 53 | 12:07 | How to Choose Your Budget in Meta Ads (2025) | https://www.youtube.com/watch?v=aNPuuRMok4M |
+| 54 | 2:41 | Join Meta Ads Mastery - Meta Ads Community by Michael Diaz | https://www.youtube.com/watch?v=6_SbecQTM1M |
+| 55 | 18:30 | Dealing with Meta Ads Up & Down Performance (2025) | https://www.youtube.com/watch?v=6idxSiVs-oo |
+| 56 | 18:09 | What You Need to Know About the New Meta Adv+ Update (March 2025) | https://www.youtube.com/watch?v=kDesS_vSOro |
+| 57 | 12:49 | This 1 Simple Action Literally Saved This Ad Account's Performance | https://www.youtube.com/watch?v=IjC9SokBYj8 |
+| 58 | 18:19 | New vs. Seasoned Meta Ad Accounts (2025) | https://www.youtube.com/watch?v=a_WJQvrDFWw |
+| 59 | 50:32 | 50-Minute Meta Ads Crash Course (2025) | https://www.youtube.com/watch?v=B9x8prTsR_Y |
+| 60 | 14:40 | Be Careful Updating Your Audience Segments in Meta Ads! ⚠️ | https://www.youtube.com/watch?v=wmBPwcDRWWA |
+| 61 | 7:08 | Mindset You Need to Succeed With Meta Ads in 2025 | https://www.youtube.com/watch?v=rIqBz9WPBDw |
+| 62 | 12:59 | Hidden Patterns Top Meta Advertisers Always Spot (Do You?) | https://www.youtube.com/watch?v=V3wYxg62SqQ |
+| 63 | 14:44 | How to Deal With Bad Days On Meta Ads (2025) | https://www.youtube.com/watch?v=GIBjgJnLU00 |
+| 64 | 13:40 | 4 Key Meta Ads Testing Principles You Need to Know! | https://www.youtube.com/watch?v=WenRiBVXGRs |
+| 65 | 34:57 | Top 10 Most Valuable Things I Learned About Meta Ads in 2024 | https://www.youtube.com/watch?v=TLOnOcGu0mc |
+| 66 | 8:35 | Advertising on Meta: Welcome to my NEW channel! | https://www.youtube.com/watch?v=TCV1Fd0mLOo |
+| 67 | 4:17 | Meta Ads CBO Optimization Thought Process (Nov 2024) | https://www.youtube.com/watch?v=k1zkgHdRSz8 |
+| 68 | 1:11 | MANSCAPED Facebook Ads 2024 | https://www.youtube.com/watch?v=-xJC09PbUAU |
+| 69 | 2:04 | Meta Ads - Adv+ Audience vs. Original Audience | https://www.youtube.com/watch?v=WLGJQK0ZOUI |
+| 70 | 1:37 | Should you always go broad with your Facebook ad targeting? 🤔 | https://www.youtube.com/watch?v=JsrM-b2GBNY |
+| 71 | 1:09 | Meta Ads Update - August 2024 | https://www.youtube.com/watch?v=I_MIQskI1jk |
+| 72 | 1:17 | Static Images or Videos for Facebook Ads? | https://www.youtube.com/watch?v=3xgm0lvGCj8 |
+| 73 | 1:17 | How Facebook & Instagram Ads Optimize | https://www.youtube.com/watch?v=wAJC_sz23Mw |
+| 74 | 1:38 | Apply to the Black Belt Facebook Ads Mentorship Program | https://www.youtube.com/watch?v=XjrUt71KYOw |
+| 75 | 1:25 | Book a FREE 1 on 1 Call with Michael Now | https://www.youtube.com/watch?v=vUjgLIGlsLQ |
